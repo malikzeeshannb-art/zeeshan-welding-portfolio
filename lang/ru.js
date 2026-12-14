@@ -306,6 +306,24 @@ window.I18N_DICT.ru = {
   "gal.count.videos.many": "{n} видео",
   "gal.count.videos.other": "{n} видео",
 
+  // ---- certificates page ----
+  "certs.more": "Посмотреть другие сертификаты",
+  "meta.certsTitle": "Сертификаты | Zeeshan Hafeez - Сварщик труб",
+  "meta.certsDesc": "Сертификаты Zeeshan Hafeez, сварщика труб (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Сертификаты",
+  "sub.certsTitle": "Мои <span class=\"gold\">сертификаты</span>",
+  "certs.count.one": "{n} сертификат",
+  "certs.count.few": "{n} сертификата",
+  "certs.count.many": "{n} сертификатов",
+  "certs.count.other": "{n} сертификата",
+  "certs.empty": "Сертификаты скоро появятся.",
+  "certs.viewerAria": "Просмотр сертификатов",
+  "certs.openFull": "Открыть в полном размере",
+  "certs.openItem": "Открыть сертификат: {title}",
+  "certs.prev": "Предыдущий сертификат",
+  "certs.next": "Следующий сертификат",
+  "certs.close": "Закрыть",
+
   // ---- lang ----
   "lang.change": "Сменить язык",
 };

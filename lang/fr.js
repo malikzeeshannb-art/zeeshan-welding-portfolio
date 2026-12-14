@@ -304,6 +304,22 @@ window.I18N_DICT.fr = {
   "gal.count.videos.many": "{n} de vidéos",
   "gal.count.videos.other": "{n} vidéos",
 
+  // ---- certificates page ----
+  "certs.more": "Voir les autres certificats",
+  "meta.certsTitle": "Certificats | Zeeshan Hafeez - Soudeur tuyauteur",
+  "meta.certsDesc": "Certificats de Zeeshan Hafeez, soudeur tuyauteur (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certificats",
+  "sub.certsTitle": "Mes <span class=\"gold\">certificats</span>",
+  "certs.count.one": "{n} certificat",
+  "certs.count.other": "{n} certificats",
+  "certs.empty": "Les certificats arrivent bientôt.",
+  "certs.viewerAria": "Visionneuse de certificats",
+  "certs.openFull": "Ouvrir en taille réelle",
+  "certs.openItem": "Ouvrir le certificat : {title}",
+  "certs.prev": "Certificat précédent",
+  "certs.next": "Certificat suivant",
+  "certs.close": "Fermer",
+
   // ---- lang ----
   "lang.change": "Changer de langue",
 };

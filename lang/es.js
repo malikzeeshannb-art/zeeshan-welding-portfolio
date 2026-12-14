@@ -304,6 +304,22 @@ window.I18N_DICT.es = {
   "gal.count.videos.many": "{n} de videos",
   "gal.count.videos.other": "{n} videos",
 
+  // ---- certificates page ----
+  "certs.more": "Ver otros certificados",
+  "meta.certsTitle": "Certificados | Zeeshan Hafeez - Soldador de tuberías",
+  "meta.certsDesc": "Certificados de Zeeshan Hafeez, soldador de tuberías (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certificados",
+  "sub.certsTitle": "Mis <span class=\"gold\">certificados</span>",
+  "certs.count.one": "{n} certificado",
+  "certs.count.other": "{n} certificados",
+  "certs.empty": "Los certificados llegarán pronto.",
+  "certs.viewerAria": "Visor de certificados",
+  "certs.openFull": "Abrir en tamaño completo",
+  "certs.openItem": "Abrir certificado: {title}",
+  "certs.prev": "Certificado anterior",
+  "certs.next": "Certificado siguiente",
+  "certs.close": "Cerrar",
+
   // ---- lang ----
   "lang.change": "Cambiar idioma",
 };

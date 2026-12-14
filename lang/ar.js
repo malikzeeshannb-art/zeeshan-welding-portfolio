@@ -308,6 +308,26 @@ window.I18N_DICT.ar = {
   "gal.count.videos.few": "{n} فيديوهات",
   "gal.count.videos.many": "{n} فيديو",
 
+  // ---- certificates page ----
+  "certs.more": "عرض الشهادات الأخرى",
+  "meta.certsTitle": "الشهادات | Zeeshan Hafeez - لحّام أنابيب",
+  "meta.certsDesc": "شهادات Zeeshan Hafeez، لحّام أنابيب (6G SMAW، ASME القسم IX).",
+  "sub.certsEyebrow": "الشهادات",
+  "sub.certsTitle": "<span class=\"gold\">شهاداتي</span>",
+  "certs.count.zero": "لا توجد شهادات",
+  "certs.count.one": "شهادة واحدة",
+  "certs.count.two": "شهادتان",
+  "certs.count.few": "{n} شهادات",
+  "certs.count.many": "{n} شهادة",
+  "certs.count.other": "{n} شهادة",
+  "certs.empty": "الشهادات قادمة قريبًا.",
+  "certs.viewerAria": "عارض الشهادات",
+  "certs.openFull": "فتح بالحجم الكامل",
+  "certs.openItem": "فتح الشهادة: {title}",
+  "certs.prev": "الشهادة السابقة",
+  "certs.next": "الشهادة التالية",
+  "certs.close": "إغلاق",
+
   // ---- lang ----
   "lang.change": "تغيير اللغة",
 };

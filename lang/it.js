@@ -304,6 +304,22 @@ window.I18N_DICT.it = {
   "gal.count.videos.many": "{n} di video",
   "gal.count.videos.other": "{n} video",
 
+  // ---- certificates page ----
+  "certs.more": "Vedi altri certificati",
+  "meta.certsTitle": "Certificati | Zeeshan Hafeez - Saldatore di tubazioni",
+  "meta.certsDesc": "Certificati di Zeeshan Hafeez, saldatore di tubazioni (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certificati",
+  "sub.certsTitle": "I miei <span class=\"gold\">certificati</span>",
+  "certs.count.one": "{n} certificato",
+  "certs.count.other": "{n} certificati",
+  "certs.empty": "I certificati arriveranno presto.",
+  "certs.viewerAria": "Visualizzatore certificati",
+  "certs.openFull": "Apri a dimensione intera",
+  "certs.openItem": "Apri certificato: {title}",
+  "certs.prev": "Certificato precedente",
+  "certs.next": "Certificato successivo",
+  "certs.close": "Chiudi",
+
   // ---- lang ----
   "lang.change": "Cambia lingua",
 };

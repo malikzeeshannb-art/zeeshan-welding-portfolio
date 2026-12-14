@@ -1367,3 +1367,20 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--c-heading); line-height
 /* language names are shown in their own script, even before that font is loaded */
 .lang-menu__name:lang(ar), .lang-menu__name:lang(ur) { font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; }
 .lang-menu__name:lang(hi) { font-family: "Noto Sans Devanagari", "Nirmala UI", "Segoe UI", system-ui, sans-serif; }
+
+/* =====================================================================
+   CERTIFICATES PAGE (certificates.html)  -  card grid
+   ===================================================================== */
+.ctile {
+  display: flex; flex-direction: column; width: 100%; text-align: start; overflow: hidden;
+  border-radius: var(--r-md); border: 1px solid var(--c-border); background: var(--c-surface-2);
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.ctile:hover, .ctile:focus-visible { transform: translateY(-4px); border-color: var(--c-border-strong); box-shadow: var(--shadow-card); }
+.ctile__media { display: grid; place-items: center; aspect-ratio: var(--tile-ratio); padding: var(--sp-2); background: rgba(0, 0, 0, 0.25); }
+.ctile__media img { width: 100%; height: 100%; object-fit: contain; }
+.ctile__pdf { font-size: 3.2rem; color: var(--c-gold-text); }
+.ctile__body { display: grid; gap: 2px; padding: var(--sp-3) var(--sp-4); }
+.ctile__title { font-weight: 600; font-size: 0.95rem; color: var(--c-heading); }
+.ctile__meta { font-size: 0.8rem; color: var(--c-text-muted); }
+.certs-full { font-size: 0.85rem; }

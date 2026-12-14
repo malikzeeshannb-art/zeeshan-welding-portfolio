@@ -302,6 +302,22 @@ window.I18N_DICT.hi = {
   "gal.count.videos.one": "{n} वीडियो",
   "gal.count.videos.other": "{n} वीडियो",
 
+  // ---- certificates page ----
+  "certs.more": "अन्य प्रमाणपत्र देखें",
+  "meta.certsTitle": "प्रमाणपत्र | Zeeshan Hafeez - पाइप वेल्डर",
+  "meta.certsDesc": "पाइप वेल्डर Zeeshan Hafeez (6G SMAW, ASME Section IX) के प्रमाणपत्र।",
+  "sub.certsEyebrow": "प्रमाणपत्र",
+  "sub.certsTitle": "मेरे <span class=\"gold\">प्रमाणपत्र</span>",
+  "certs.count.one": "{n} प्रमाणपत्र",
+  "certs.count.other": "{n} प्रमाणपत्र",
+  "certs.empty": "प्रमाणपत्र जल्द आ रहे हैं।",
+  "certs.viewerAria": "प्रमाणपत्र व्यूअर",
+  "certs.openFull": "पूरे आकार में खोलें",
+  "certs.openItem": "प्रमाणपत्र खोलें: {title}",
+  "certs.prev": "पिछला प्रमाणपत्र",
+  "certs.next": "अगला प्रमाणपत्र",
+  "certs.close": "बंद करें",
+
   // ---- lang ----
   "lang.change": "भाषा बदलें",
 };

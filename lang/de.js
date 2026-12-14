@@ -302,6 +302,22 @@ window.I18N_DICT.de = {
   "gal.count.videos.one": "{n} Video",
   "gal.count.videos.other": "{n} Videos",
 
+  // ---- certificates page ----
+  "certs.more": "Weitere Zertifikate ansehen",
+  "meta.certsTitle": "Zertifikate | Zeeshan Hafeez - Rohrschweißer",
+  "meta.certsDesc": "Zertifikate von Zeeshan Hafeez, Rohrschweißer (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Zertifikate",
+  "sub.certsTitle": "Meine <span class=\"gold\">Zertifikate</span>",
+  "certs.count.one": "{n} Zertifikat",
+  "certs.count.other": "{n} Zertifikate",
+  "certs.empty": "Zertifikate folgen bald.",
+  "certs.viewerAria": "Zertifikatsanzeige",
+  "certs.openFull": "In voller Größe öffnen",
+  "certs.openItem": "Zertifikat öffnen: {title}",
+  "certs.prev": "Vorheriges Zertifikat",
+  "certs.next": "Nächstes Zertifikat",
+  "certs.close": "Schließen",
+
   // ---- lang ----
   "lang.change": "Sprache ändern",
 };

@@ -302,6 +302,22 @@ window.I18N_DICT.no = {
   "gal.count.videos.one": "{n} video",
   "gal.count.videos.other": "{n} videoer",
 
+  // ---- certificates page ----
+  "certs.more": "Se andre sertifikater",
+  "meta.certsTitle": "Sertifikater | Zeeshan Hafeez - Rørsveiser",
+  "meta.certsDesc": "Sertifikater for Zeeshan Hafeez, rørsveiser (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Sertifikater",
+  "sub.certsTitle": "Mine <span class=\"gold\">sertifikater</span>",
+  "certs.count.one": "{n} sertifikat",
+  "certs.count.other": "{n} sertifikater",
+  "certs.empty": "Sertifikater kommer snart.",
+  "certs.viewerAria": "Sertifikatvisning",
+  "certs.openFull": "Åpne i full størrelse",
+  "certs.openItem": "Åpne sertifikat: {title}",
+  "certs.prev": "Forrige sertifikat",
+  "certs.next": "Neste sertifikat",
+  "certs.close": "Lukk",
+
   // ---- lang ----
   "lang.change": "Bytt språk",
 };

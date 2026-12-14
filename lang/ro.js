@@ -304,6 +304,23 @@ window.I18N_DICT.ro = {
   "gal.count.videos.few": "{n} videoclipuri",
   "gal.count.videos.other": "{n} de videoclipuri",
 
+  // ---- certificates page ----
+  "certs.more": "Vezi alte certificate",
+  "meta.certsTitle": "Certificate | Zeeshan Hafeez - Sudor de țevi",
+  "meta.certsDesc": "Certificatele lui Zeeshan Hafeez, sudor de țevi (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certificate",
+  "sub.certsTitle": "Certificatele <span class=\"gold\">mele</span>",
+  "certs.count.one": "{n} certificat",
+  "certs.count.few": "{n} certificate",
+  "certs.count.other": "{n} de certificate",
+  "certs.empty": "Certificatele vor fi disponibile în curând.",
+  "certs.viewerAria": "Vizualizator de certificate",
+  "certs.openFull": "Deschide la dimensiune completă",
+  "certs.openItem": "Deschide certificatul: {title}",
+  "certs.prev": "Certificatul anterior",
+  "certs.next": "Certificatul următor",
+  "certs.close": "Închide",
+
   // ---- lang ----
   "lang.change": "Schimbă limba",
 };

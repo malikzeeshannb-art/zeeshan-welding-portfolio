@@ -341,7 +341,7 @@
     { sound: "copied",  sel: "#certIdNumber" },
     { sound: "back",    sel: ".modal__close, .sidebar__close, [data-contact-close]" },     // every close (X) button
     { sound: "click",   sel: "#langList, #cvList, .modal__actions, .contact-grid, .footer__social .social, .fab-whatsapp" },                       // choices inside menus and popups
-    { sound: "launch",  sel: ".gcard" },
+    { sound: "launch",  sel: ".gcard, #certMoreLink" },
     { sound: "open",    sel: ".lang-menu, .theme-toggle, .menu-btn" },
     { sound: "opening", sel: ".btn--primary" },
     { sound: "click2",  sel: ".top-nav .nav-link" },                                       // header menu only

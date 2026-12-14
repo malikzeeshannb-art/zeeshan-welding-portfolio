@@ -306,6 +306,22 @@ window.I18N_DICT.en = {
   "gal.openPhoto": "Open photo: {title}",
   "gal.playVideo": "Play video: {title}",
 
+  // ---- certificates page ----
+  "certs.more": "View other certificates",
+  "meta.certsTitle": "Certificates | Zeeshan Hafeez - Pipe Welder",
+  "meta.certsDesc": "Certificates of Zeeshan Hafeez, pipe welder (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certificates",
+  "sub.certsTitle": "My <span class=\"gold\">Certificates</span>",
+  "certs.count.one": "{n} certificate",
+  "certs.count.other": "{n} certificates",
+  "certs.empty": "Certificates are coming soon.",
+  "certs.viewerAria": "Certificate viewer",
+  "certs.openFull": "Open full size",
+  "certs.openItem": "Open certificate: {title}",
+  "certs.prev": "Previous certificate",
+  "certs.next": "Next certificate",
+  "certs.close": "Close",
+
   // ---- lang ----
   "lang.change": "Change language",
 };

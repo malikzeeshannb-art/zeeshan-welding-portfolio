@@ -300,6 +300,22 @@ window.I18N_DICT.ur = {
   "gal.openPhoto": "تصویر کھولیں: {title}",
   "gal.playVideo": "ویڈیو چلائیں: {title}",
 
+  // ---- certificates page ----
+  "certs.more": "دیگر سرٹیفکیٹس دیکھیں",
+  "meta.certsTitle": "سرٹیفکیٹس | Zeeshan Hafeez - پائپ ویلڈر",
+  "meta.certsDesc": "پائپ ویلڈر Zeeshan Hafeez (6G SMAW, ASME Section IX) کے سرٹیفکیٹس۔",
+  "sub.certsEyebrow": "سرٹیفکیٹس",
+  "sub.certsTitle": "میرے <span class=\"gold\">سرٹیفکیٹس</span>",
+  "certs.count.one": "{n} سرٹیفکیٹ",
+  "certs.count.other": "{n} سرٹیفکیٹس",
+  "certs.empty": "سرٹیفکیٹس جلد آ رہے ہیں۔",
+  "certs.viewerAria": "سرٹیفکیٹ ویور",
+  "certs.openFull": "مکمل سائز میں کھولیں",
+  "certs.openItem": "سرٹیفکیٹ کھولیں: {title}",
+  "certs.prev": "پچھلا سرٹیفکیٹ",
+  "certs.next": "اگلا سرٹیفکیٹ",
+  "certs.close": "بند کریں",
+
   // ---- lang ----
   "lang.change": "زبان تبدیل کریں",
 };

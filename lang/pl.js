@@ -306,6 +306,24 @@ window.I18N_DICT.pl = {
   "gal.count.videos.many": "{n} filmów",
   "gal.count.videos.other": "{n} filmu",
 
+  // ---- certificates page ----
+  "certs.more": "Zobacz inne certyfikaty",
+  "meta.certsTitle": "Certyfikaty | Zeeshan Hafeez - Spawacz rur",
+  "meta.certsDesc": "Certyfikaty Zeeshana Hafeeza, spawacza rur (6G SMAW, ASME Section IX).",
+  "sub.certsEyebrow": "Certyfikaty",
+  "sub.certsTitle": "Moje <span class=\"gold\">certyfikaty</span>",
+  "certs.count.one": "{n} certyfikat",
+  "certs.count.few": "{n} certyfikaty",
+  "certs.count.many": "{n} certyfikatów",
+  "certs.count.other": "{n} certyfikatu",
+  "certs.empty": "Certyfikaty pojawią się wkrótce.",
+  "certs.viewerAria": "Przeglądarka certyfikatów",
+  "certs.openFull": "Otwórz w pełnym rozmiarze",
+  "certs.openItem": "Otwórz certyfikat: {title}",
+  "certs.prev": "Poprzedni certyfikat",
+  "certs.next": "Następny certyfikat",
+  "certs.close": "Zamknij",
+
   // ---- lang ----
   "lang.change": "Zmień język",
 };
