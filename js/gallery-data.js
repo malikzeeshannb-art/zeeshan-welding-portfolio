@@ -24,9 +24,9 @@
 var PHOTOS = [
   // To use the examples: delete the two slashes (//) at the start of the line.
   { src: "assets/gallery/photos/pipe-6g-01.WEBP", title: "6G pipe welding", caption: "practice SMAW filling after open-root & hot pass" },
-  { src: "assets/gallery/photos/pipe-for-weld.png", title: "4.5 inch pipe ready for 6G weld", caption: "4.5 inch pipe, 7 mm wall thickness, 2.3 mm root gap, 37.5° bevel. Bevel width = tan(37.5°) × (wall thickness − root face) fit-up ready for 6G weld!" },
+  { src: "assets/gallery/photos/pipe-for-weld.webp", title: "4.5 inch pipe ready for 6G weld", caption: "4.5 inch pipe, 7 mm wall thickness, 2.3 mm root gap, 37.5° bevel. Bevel width = tan(37.5°) × (wall thickness − root face) fit-up ready for 6G weld!" },
   { src: "assets/gallery/photos/welded-2-pipes-cap-view.png", title: "Completed pipe butt joints - cover passes", caption: "Two completed SMAW butt joints on pipe coupons, with even, well-tied-in cover passes and no visible undercut or spatter on the surface." },
-  { src: "assets/gallery/photos/rootpass-weld.png", title: "Open-root penetration bead (inside view)", caption: "Internal root bead of an open-root pipe joint, showing uniform penetration and consistent bead width around the bore." },
+  { src: "assets/gallery/photos/rootpass-weld.webp", title: "Open-root penetration bead (inside view)", caption: "Internal root bead of an open-root pipe joint, showing uniform penetration and consistent bead width around the bore." },
   // { src: "assets/gallery/photos/pipe-6g-01.", title: "6G pipe welding", caption: "SMAW open-root practice" },
   // { src: "assets/gallery/photos/steel-frame.jpg", title: "Steel frame", caption: "Fabrication work" },
 ];
